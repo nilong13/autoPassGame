@@ -1,0 +1,50 @@
+# 模板定义
+# path: 单文件（常用）
+# files: 多文件备选（按钮背景会变时使用）
+
+skip_btn:
+  path: "skip_btn.png"
+  description: "跳过按钮"
+  region: [1166, 11, 203, 83]
+
+confirm_skip:
+  path: "confirm_skip.png"
+  region: [584, 420, 175, 107]
+
+confirm_btn:
+  path: "confirm_btn.png"
+  region: [955, 518, 221, 102]
+
+chapter01_01:
+  path: "chapter01_01.png"
+
+chapter01_02:
+  path: "chapter01_02.png"
+
+chapter01_03:
+  path: "chapter01_03.png"
+
+chapter01_04:
+  path: "chapter01_04.png"
+
+success_confirm:
+  path: "success_confirm.png"
+
+enter_btn:
+  path: "enter_btn.png"
+  region: [1218, 793, 176, 98]
+
+battle_ui:
+  path: "battle_ui.png"
+
+auto_play:
+  path: "auto_play.png"
+
+enemy:
+  path: "enemy.png"
+
+end_turn_btn:
+  path: "end_turn_btn.png"
+
+next_page_btn:
+  path: "next_page_btn.png"

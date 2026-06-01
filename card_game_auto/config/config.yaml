@@ -1,0 +1,78 @@
+game:
+  window_title: "卡厄思梦境"
+  process_name:
+  resolution: [1600, 900]
+
+card_slots:
+  0: [200, 750]
+  1: [450, 750]
+  2: [700, 750]
+  3: [950, 750]
+  4: [1200, 750]
+
+global:
+  default_confidence: 0.8
+  action_interval: 0.3
+
+auto_handlers:
+  - template: "skip_btn"
+    action: click
+    description: "跳过按钮"
+    chain_once: true
+    chain:
+      - template: "confirm_skip"
+        action: click
+        description: "勾选跳过"
+      - template: "confirm_btn"
+        action: click
+        description: "确认跳过"
+  - template: "success_confirm"
+    action: click
+    description: "剧情/战斗完成确认"
+
+workflow: "skip_prologue"
+
+workflows:
+  skip_prologue:
+    - action: focus_window
+      description: "激活游戏窗口"
+#    - action: find_and_click
+#      template: "chapter01_01"
+#      retry: 20
+#      interval: 1.0
+#      description: "选择第一章01"
+#    - action: find_and_click
+#      template: "enter_btn"
+#      retry: 10
+#      interval: 1.0
+#      description: "点击进入剧情"
+#    - action: find_and_click
+#      template: "chapter01_02"
+#      retry: 20
+#      interval: 1.0
+#      description: "选择第一章02"
+#    - action: find_and_click
+#      template: "enter_btn"
+#      retry: 10
+#      interval: 1.0
+#      description: "点击进入剧情"
+#    - action: find_and_click
+#      template: "chapter01_03"
+#      retry: 20
+#      interval: 1.0
+#      description: "选择第一章03"
+#    - action: find_and_click
+#      template: "enter_btn"
+#      retry: 10
+#      interval: 1.0
+#      description: "点击进入剧情"
+    - action: find_and_click
+      template: "chapter01_04"
+      retry: 20
+      interval: 1.0
+      description: "选择第一章04"
+    - action: find_and_click
+      template: "enter_btn"
+      retry: 10
+      interval: 1.0
+      description: "点击进入剧情"
